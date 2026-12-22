@@ -1,5 +1,8 @@
+
 `
  curl "https://raw.githubusercontent.com/Harshitprajapati10/dl-lab-2026/refs/heads/main/zcodex.json" -o "$env:APPDATA\Code\User\snippets\python.json"
+
+  curl "https://raw.githubusercontent.com/Harshitprajapati10/dl-lab-2026/refs/heads/main/vggnn.json" -o "$env:APPDATA\Code\User\snippets\python.json"
 
 python -m venv venv
 
